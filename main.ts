@@ -1,6 +1,8 @@
 // The Comment Above the Code — make.fun entry
 // Writes exactly one line (the comment a developer left above fragile
 // production code) to /output/entry.txt, as the competition requires.
+// The joke: the TODO was written in 2016 to be removed once the
+// migration finished. The migration finished in 2019. The TODO stayed.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
